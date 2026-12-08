@@ -6,11 +6,10 @@ PAGES
 - index.html: Home
 - about.html: About
 - services.html: Video editing, content creation and social media content
-- video-editing.html: Video editing service and reel sample
-- content-creation.html: Content creation service and reel sample
-- work.html: Selected Instagram reels
-- social-media-content.html: Reel gallery with internal detail-page links
-- reel-dlhz9bsph8i.html and reel-ddtjjcyvtaf.html: Reel previews and Instagram watch links
+- video-editing.html: Video editing service overview
+- content-creation.html: Content creation service overview
+- work.html: Creative disciplines and service links
+- social-media-content.html: Social content overview and contact links
 - contact.html: Email and contact information
 
 SHARED FILES
@@ -24,4 +23,4 @@ PUBLISHING
 Changes pushed to the main branch are published by GitHub Pages:
 https://sunilkumarjofficial.github.io/sunil-portfolio/
 
-Google Fonts and Instagram embeds load from their respective providers. Direct Instagram links remain available if an embed cannot load.
+Google Fonts load from Google Fonts.

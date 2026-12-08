@@ -35,3 +35,4 @@ html{scroll-padding-top:90px}body{min-width:320px;line-height:1.55}.skip-link{po
 @media(max-width:1080px){.nav a{min-height:44px}}
 @media(max-width:800px){.brand,.button,.text-link,.card-link,.footer-inner>a:last-child,.contact-details a,.reel-gallery-caption a.card-index,.reel-gallery-caption h2 a,.reel-gallery-caption .reel-info-link,.reel-pagination a{min-height:44px}.detail-back,.text-link,.card-link,.footer-inner>a:last-child,.contact-details a,.reel-gallery-caption a.card-index,.reel-gallery-caption h2 a,.reel-gallery-caption .reel-info-link,.reel-pagination a{display:inline-flex;align-items:center}}
 @media(max-width:380px){.hero-art .orbit-two{width:clamp(190px,calc(100vw - 130px),245px)}}
+.service-detail-layout.service-detail-text{max-width:760px;grid-template-columns:minmax(0,1fr);justify-content:center}.service-detail-text .service-detail-copy{max-width:none}
