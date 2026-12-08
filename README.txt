@@ -7,7 +7,8 @@ PAGES
 - about.html: About
 - services.html: Video editing, content creation and social media content
 - work.html: Selected Instagram reels
-- social-media-content.html: Instagram reel embeds and watch links
+- social-media-content.html: Reel gallery with internal detail-page links
+- reel-dlhz9bsph8i.html and reel-ddtjjcyvtaf.html: Reel previews and Instagram watch links
 - contact.html: Email and contact information
 
 SHARED FILES
