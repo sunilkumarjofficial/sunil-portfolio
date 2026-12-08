@@ -6,6 +6,8 @@ PAGES
 - index.html: Home
 - about.html: About
 - services.html: Video editing, content creation and social media content
+- video-editing.html: Video editing service and reel sample
+- content-creation.html: Content creation service and reel sample
 - work.html: Selected Instagram reels
 - social-media-content.html: Reel gallery with internal detail-page links
 - reel-dlhz9bsph8i.html and reel-ddtjjcyvtaf.html: Reel previews and Instagram watch links
