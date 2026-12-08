@@ -10,6 +10,8 @@ PAGES
 - content-creation.html: Content creation service overview
 - work.html: Creative disciplines and service links
 - social-media-content.html: Social content overview and contact links
+- 404.html: Branded not-found page with working navigation
+- Legacy detail URLs: Redirect to social-media-content.html
 - contact.html: Email and contact information
 
 SHARED FILES
